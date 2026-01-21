@@ -1,0 +1,32 @@
+	{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build and Deploy Mod",
+            "type": "shell",
+            "command": "mvn package; if ($LASTEXITCODE -eq 0) { copy target/*.jar 'D:\\Dev\\projects\\hytale\\tools\\2026.01.17-4b0f30090\\Server\\mods' }",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$javac"],
+			"options": {
+                "shell": {
+                    "executable": "powershell.exe",
+                    "args": ["-Command"]
+                }
+            }
+        },
+		{
+			"label": "Launch Server",
+			"type": "shell",
+			"options": {
+				"shell": {
+					"executable": "powershell.exe",
+					"args": ["-Command"]
+				}
+			},
+			"command": "D:\\Dev\\projects\\hytale\\tools\\2026.01.17-4b0f30090\\Server\\launch.ps1"
+		}
+    ]
+}

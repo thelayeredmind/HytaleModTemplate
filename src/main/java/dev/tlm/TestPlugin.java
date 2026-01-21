@@ -1,16 +1,17 @@
-package dev.hytalemodding;
+package dev.tlm;
+
+import javax.annotation.Nonnull;
 
 import com.hypixel.hytale.server.core.event.events.player.PlayerReadyEvent;
 import com.hypixel.hytale.server.core.plugin.JavaPlugin;
 import com.hypixel.hytale.server.core.plugin.JavaPluginInit;
-import dev.hytalemodding.commands.ExampleCommand;
-import dev.hytalemodding.events.ExampleEvent;
 
-import javax.annotation.Nonnull;
+import dev.tlm.commands.ExampleCommand;
+import dev.tlm.events.ExampleEvent;
 
-public class ExamplePlugin extends JavaPlugin {
+public class TestPlugin extends JavaPlugin {
 
-    public ExamplePlugin(@Nonnull JavaPluginInit init) {
+    public TestPlugin(@Nonnull JavaPluginInit init) {
         super(init);
     }
 
